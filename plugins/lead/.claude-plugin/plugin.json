@@ -6,7 +6,7 @@
   },
   "repository": "https://github.com/thanghokdps/claude-root",
   "license": "MIT",
-  "description": "Improve the process: weekly retro, session diagnosis, authoring skills.",
+  "description": "Improve the process: weekly retro, daily report, session diagnosis, authoring skills.",
   "keywords": ["retro", "process"],
   "dependencies": ["core"]
 }
